@@ -19,12 +19,6 @@ pip install -r requirements.txt
 
 ### 2. 환경변수 설정
 
-`env_example.txt` 파일을 참고하여 `.env` 파일을 생성하고 SOLAPI API 키를 설정하세요.
-
-```bash
-cp env_example.txt .env
-```
-
 `.env` 파일을 편집하여 실제 SOLAPI API 키를 입력하세요:
 
 ```
